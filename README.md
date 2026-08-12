@@ -3,9 +3,9 @@
 **Designer de Moda em transição para Dados & Tecnologia**  
 📍 Belo Horizonte - MG, Brasil
 
-Tenho **28 anos**, graduada em **Design de Moda (UFMG)** e cursando **Fashion Business (FAAP)**.  
+Tenho **29 anos**, estou cursando **Ciência da Computação**, já graduada em **Design de Moda (UFMG)**.  
 Construí minha carreira na moda com foco em **pesquisa de tendências, comportamento do consumidor e comunicação estratégica**.  
-Hoje em **transição para Ciência e Engenharia de Dados**, unindo minha bagagem criativa e analítica.  
+Hoje em **transição para Ciência da Computação com foco em Engenharia de Dados**, unindo minha bagagem criativa e analítica.  
 Acredito que **dados só geram valor quando contam boas histórias**.
 
 ---
